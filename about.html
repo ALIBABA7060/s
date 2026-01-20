@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('laip.jpeg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+           color: white
+           
+        }
+        header {
+           
+            color: rgb(255, 253, 253);
+            padding: 1rem 0;
+            text-align: center;
+        }
+        nav {
+           
+            color: rgb(255, 255, 255);
+            padding: 3rem 0;
+            text-align: left;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            
+        }
+        nav a:hover {
+            color:rgb(226, 28, 28)
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 1rem;
+         
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            text-align: center;
+        }
+        h1 {
+            color: white;
+            text-align: left;
+            margin-left: 43%;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            
+        }
+        label {
+            margin: 0.5rem 0 0.2rem;
+            font-weight: bold;
+            text-align: left;
+        }
+        input, textarea, button {
+            padding: 0.8rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+        button {
+            background-color: rgb(252, 9, 9);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: black;
+        }
+        #w{
+            font-size: larger;
+        }
+    </style>
+    <script>
+        function handleFeedback(event) {
+            event.preventDefault();
+            alert('Thank you for your feedback!');
+        }
+    </script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dr.html">Product</a>
+        <a href="about.html">Feedback</a>
+        <a href="g.html">Contact</a>
+    </nav>
+    <header>
+        <h1 style="color: rgb(255, 255, 255);">Feedback</h1>
+    </header>
+
+  
+
+    <div class="container">
+        <h2 style="color: rgb(255, 255, 255);">We Value Your Feedback</h2>
+        <p id="w" style="color: rgb(255, 255, 255) ;">Please let us know your thoughts about our services. Your feedback helps us improve!</p>
+
+        <form onsubmit="handleFeedback(event)">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="message">Your Feedback:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Share your feedback here..." required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+</body>
+</html>
